@@ -1,99 +1,39 @@
 <!DOCTYPE html>
 <html lang="pl">
-<head>
-<meta charset="UTF-8">
-<title>Tabele </title>
-<style>
-table, th, td {
-  border: 1px solid black;
-  border-collapse: collapse;
-}
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Planer zadań</title>
+        <link rel="stylesheet" href="styl.css">
+    </head>
+    <body>
+        <aside>
+            <img src="obraz.jpg" alt="notatki">
+        </aside>
 
-td {
-  text-align: center;
-}
+        <header>
+            <h2>Moje zadania</h2>
+        </header>
 
-.color {
-            background-color: #eaf2dd;
-        }
-.color2 {
-            background-color: #d7e3bd;
-    }
-.color3 {
-            background-color: #c2d69b;
-    }
-.color4 {
-            background-color: #ceeaff;
-    }
+        <nav>
+            <input type="text" name="zadanie" id="zadanie" placeholder="dodaj zadanie...">
+            <button type="button" onlick="dodaj()">Dodaj</button>
+        </nav>
 
-</style>
+        <main>
+            <ul>
+                <li>Wyprowadzić psa <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+                <li>Gimnastyka <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+                <li>Zakupy <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+                <li>Spacer z kumplem <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+                <li>Odrabianie lekcji z młodszą siostrą <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+                <li>Projekt na geografię <button type="button" onlick="wykonane(this)">Wykonane</button></li>
+            </ul>
+        </main>
 
-</head>
-<body>
-
-<table border="1" style="width:11%">
-<tr style="background-color:#ceeaff;color:#000000;">
-<th>1</th> <th>2</th> <th>3</th> <th>4</th> <th>5</th> <th>6</th>
-</tr>
-<tr>
-<th class="color4">2</th> <td>a</td> <td class="color">b</td> <td class="color">c</td> <td>d</td> <td>e</td>
-</tr>
-<tr>
-<th class="color4">3</th> <td>f</td> <td>g</td> <td>h</td> <td>i</td> <td class="color2">j</td>
-</tr>
-<tr>
-<th class="color4">4</th> <td>k</td> <td>l</td> <td>m</td> <td>n</td> <td class="color2">o</td>
-</tr>
-<tr>
-<th class="color4">5</th> <td class="color3">p</td> <td class="color3">q</td> <td class="color3">r</td> <td>s</td> <td>t</td> 
-</tr>
-<tr>
-<th class="color4">6</th> <td class="color3">u</td> <td class="color3">v</td> <td class="color3">w</td> <td>y</td> <td>z</td>
-</tr>
-</table>
-
-<table border="1" style="width:11%">
-<tr style="background-color:#ceeaff;color:#000000;">
-<th>1</th> <th>2</th> <th>3</th> <th>4</th> <th style="width:20%">5</th> <th>6</th>
-</tr>
-<tr>
-<th class="color4">2</th> <td>a</td> <td colspan="2" class="color">b, c</td> <td>d</td> <td>e</td>
-</tr>
-<tr>
-<th class="color4">3</th> <td>f</td> <td>g</td> <td>h</td> <td>i</td> <td rowspan="2" class="color2">j, o</td>
-</tr>
-<tr>
-<th class="color4">4</th> <td>k</td> <td>l</td> <td>m</td> <td>n</td>
-</tr>
-<tr>
-<th class="color4">5</th> <td colspan="3" rowspan="2" class="color3">p, q, r, u, v, w</td> <td>s</td> <td>t</td> 
-</tr>
-<tr>
-<th class="color4">6</th> <td>y</td> <td>z</td>
-</tr>
-</table>
-<table border="1" style="width:11%">
-<tr style="background-color:#ceeaff;color:#000000;">
-<th>1</th> <th>2</th> <th>3</th> <th>4</th> <th>5</th> <th>6</th>
-</tr>
-<tr>
-<th class="color4">2</th> <td>a</td> <td >b</td> <td>c</td> <td>d</td> <td>e</td>
-</tr>
-<tr>
-<th class="color4">3</th> <td>f</td> <td>g</td> <td>h</td> <td>i</td> <td >j</td>
-</tr>
-<tr>
-<th class="color4">4</th> <td>k</td> <td>l</td> <td>m</td> <td>n</td> <td>o</td>
-</tr>
-<tr>
-<th class="color4">5</th> <td>p</td> <td>q</td> <td colspan="1" rowspan="2" class="color3"> r,w </td> <td>s</td> <td>t</td> 
-</tr>
-<tr>
-<th class="color4">6</th> <td >u</td> <td> v</td> </td> <td>y</td> <td>z</td>
-</tr>
-</table>
-
-
-</body>
+        <footer>
+            <h3>Notatki: 22</h3>
+        </footer>
+        <script src="main.js"></script>
+    </body>
 </html>
-
